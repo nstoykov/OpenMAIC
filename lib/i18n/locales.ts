@@ -19,4 +19,5 @@ export const supportedLocales = [
   { code: 'ja-JP', label: '日本語', shortLabel: 'JA' },
   { code: 'ru-RU', label: 'Русский', shortLabel: 'RU' },
   { code: 'ar-SA', label: 'العربية', shortLabel: 'AR' },
+  { code: 'bg-BG', label: 'Български', shortLabel: 'BG' },
 ] as const satisfies readonly LocaleEntry[];
